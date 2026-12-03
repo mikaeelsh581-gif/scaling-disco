@@ -1,0 +1,80 @@
+prefix: "&b&lStormDuels &8» &r"
+no-permission: "&cYou do not have permission to do that."
+player-only: "&cOnly players can execute this command."
+player-not-found: "&cPlayer &e%player% &cnot found or offline."
+kit-not-found: "&cKit &e%kit% &cdoes not exist."
+already-in-match: "&cYou cannot do that while in a match."
+target-busy: "&c%player% is currently in a match or busy."
+no-arena-available: "&cNo arenas are currently available for &e%kit%&c."
+
+duel:
+  self: "&cYou cannot duel yourself."
+  sent: "&aSent a duel request to &e%target% &7(&b%kit%&7)&a."
+  received: "&e%sender% &7has challenged you to a &b%kit% &7duel! "
+  accept-button: "&a&l[Accept]"
+  accept-hover: "&aClick to accept %sender%'s duel"
+  deny-button: "&c&l[Deny]"
+  deny-hover: "&cClick to deny %sender%'s duel"
+  accepted: "&aDuel request accepted! Preparing arena..."
+  denied-sender: "&c%target% denied your duel request."
+  denied-target: "&cYou denied %sender%'s duel request."
+  expired: "&cThe duel request from &e%sender% &chas expired."
+  no-request: "&cYou have no pending duel request from &e%player%&c."
+
+queue:
+  joined: "&aJoined the &e%type% &b%kit% &aqueue."
+  left: "&cLeft the &b%kit% &cqueue."
+  already-queued: "&cYou are already in a queue. Leave it first."
+
+match:
+  countdown-title: "&b&l%seconds%"
+  countdown-subtitle: "&7Match starting..."
+  start-title: "&a&lFIGHT!"
+  start-subtitle: "&7Kit: &b%kit%"
+  hud-format: "&fOpponent: &b%opponent% &8| &c%hp%❤ &8| &e%ping%ms"
+  winner-title: "&a&lVICTORY!"
+  loser-title: "&c&lDEFEAT!"
+  end-subtitle: "&7Winner: &e%winner%"
+  forfeit: "&c%player% disconnected and forfeited the match."
+  elo-change: "&7Elo (&b%kit%&7): &e%old% &8→ &e%new% &7(%delta%&7) &8[%tier%&8]"
+  post-match-header: "&8&m----------------------------------------"
+  post-match-inventories: "&7Inspect inventories: "
+  post-match-button: "&b[%player%]"
+  post-match-hover: "&7Click to view &b%player%&7's post-match inventory"
+
+kiteditor:
+  title: "&8Kit Editor: &b%kit%"
+  saved: "&aSaved custom layout for &b%kit%&a!"
+  reset: "&eReset your &b%kit% &elayout to default."
+
+spectate:
+  gui-title: "&8Active Matches"
+  started: "&aNow spectating &e%player% &7(&b%kit%&7)."
+  stopped: "&eYou are no longer spectating."
+  no-match: "&c%player% is not currently in a match."
+  leave-item: "&c&lLeave Spectate"
+
+leaderboard:
+  gui-title: "&8Top 10 Elo: &b%kit%"
+  hologram-header: "&b&lTOP 10 &8- &e%kit%"
+  hologram-line: "&e#%rank% &f%player% &8- &b%elo% &7(%tier%&7)"
+  hologram-set: "&aSpawned Top 10 hologram for &b%kit% &aat your location."
+
+tournament:
+  started: "&b&lTOURNAMENT &8» &e%kit% &7(%max% max) is starting in &a%seconds%s&7! "
+  join-button: "&a&l[Click to Join]"
+  join-hover: "&aClick to join the %kit% tournament"
+  joined: "&aJoined the tournament! &7(&e%current%&7/&e%max%&7)"
+  left: "&cLeft the tournament."
+  full: "&cThe tournament is currently full."
+  already-running: "&cA tournament is already active."
+  not-running: "&cThere is no active tournament."
+  round-start: "&b&lTOURNAMENT &8» &eRound %round% &7has started! (&a%matches% matches&7)"
+  bye-advance: "&b&lTOURNAMENT &8» &e%player% &7received a &aBYE &7and advances to the next round."
+  champion: "&b&lTOURNAMENT &8» &6&l%winner% &ewon the &b%kit% &etournament!"
+  cancelled: "&cThe tournament was cancelled by an administrator."
+  time-limit: "&eMatch time limit reached! Winner decided by damage dealt."
+
+gui:
+  queue-title: "&8Select Queue"
+  post-match-title: "&8Inventory: &b%player%"

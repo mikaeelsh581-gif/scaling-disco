@@ -1,0 +1,53 @@
+database:
+  type: SQLITE # SQLITE or MYSQL
+  sqlite-file: "stormduels.db"
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "stormduels"
+    username: "root"
+    password: ""
+    pool-size: 10
+
+spawn:
+  world: "world"
+  x: 0.5
+  y: 65.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+match:
+  countdown-seconds: 5
+  end-delay-seconds: 4
+  duel-request-expire-seconds: 60
+  rollback-blocks-per-tick: 250
+  hud-mode: "BOSSBAR" # BOSSBAR or ACTIONBAR
+
+elo:
+  default-elo: 1000
+  k-factor: 32
+  tiers:
+    bronze:
+      min: 0
+      display: "&6Bronze"
+    silver:
+      min: 1100
+      display: "&7Silver"
+    gold:
+      min: 1300
+      display: "&eGold"
+    diamond:
+      min: 1500
+      display: "&bDiamond"
+    master:
+      min: 1800
+      display: "&d&lMaster"
+
+tournament:
+  join-countdown-seconds: 60
+  match-time-limit-seconds: 300
+  round-delay-seconds: 5
+
+leaderboard:
+  refresh-interval-seconds: 30

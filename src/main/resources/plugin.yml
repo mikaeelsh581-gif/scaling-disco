@@ -1,0 +1,43 @@
+name: StormDuels
+version: ${project.version}
+main: dev.stormduels.StormDuels
+author: StormDuels
+description: Production-ready 1.8.9 Duels, Kit Editor, Elo Leaderboards, and Tournament plugin.
+commands:
+  duel:
+    description: Challenge a player to a duel or accept/deny requests.
+    usage: /duel <player|accept|deny> [kit]
+  queue:
+    description: Open the ranked/unranked queue selector GUI.
+    usage: /queue
+    aliases: [q, play]
+  kiteditor:
+    description: Edit your personal layout for a kit.
+    usage: /kiteditor <kit>
+    aliases: [editkit, kitlayout]
+  spectate:
+    description: Spectate an active match or open the spectate menu.
+    usage: /spectate [player]
+    aliases: [spec]
+  leaderboard:
+    description: View the Top 10 Elo leaderboards.
+    usage: /leaderboard [kit]
+    aliases: [lb, top]
+  tournament:
+    description: Join, leave, view, or manage tournaments.
+    usage: /tournament <join|leave|bracket|start|cancel>
+    aliases: [tourney]
+  duels:
+    description: Admin commands for arenas, leaderboards, and reloading.
+    usage: /duels <subcommand>
+    permission: stormduels.admin
+  matchinv:
+    description: Internal command to inspect post-match inventories.
+    usage: /matchinv <matchId> <playerUuid>
+permissions:
+  stormduels.admin:
+    description: Full administrative access to StormDuels.
+    default: op
+  stormduels.tournament.start:
+    description: Allows starting and cancelling tournaments.
+    default: op
